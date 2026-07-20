@@ -1,0 +1,10 @@
+h1 {
+  margin-top: 3px;
+}
+
+.imgNasse-hero {
+  height: 300px;
+  width: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+}
