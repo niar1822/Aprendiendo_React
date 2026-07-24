@@ -15,8 +15,10 @@ import {
   SiDotnet,
 } from "react-icons/si";
 
-import { motion } from "framer-motion";
+import { DiMsqlServer } from "react-icons/di";
 
+import { motion } from "framer-motion";
+import "./skills.css";
 export default function Skills() {
   return (
     <section id="skills" className="container py-5">
@@ -40,15 +42,41 @@ export default function Skills() {
               <h4 className="mb-4">Frontend</h4>
 
               <div className="d-flex flex-wrap justify-content-center gap-4 fs-1">
-                <FaReact />
-
-                <SiJavascript />
-
-                <SiHtml5 />
-
-                <SiCss />
-
-                <FaBootstrap />
+                <motion.div
+                  whileHover={{ y: -10 }}
+                  className="d-flex flex-column align-items-center"
+                >
+                  <FaReact className="" />
+                  <p>React</p>
+                </motion.div>
+                <motion.div
+                  whileHover={{ y: -10 }}
+                  className="d-flex flex-column align-items-center"
+                >
+                  <SiJavascript />
+                  <p>Javascript</p>
+                </motion.div>
+                <motion.div
+                  whileHover={{ y: -10 }}
+                  className="d-flex flex-column align-items-center"
+                >
+                  <SiHtml5 />
+                  <p>HTML5</p>
+                </motion.div>
+                <motion.div
+                  whileHover={{ y: -10 }}
+                  className="d-flex flex-column align-items-center"
+                >
+                  <SiCss />
+                  <p>CSS</p>
+                </motion.div>
+                <motion.div
+                  whileHover={{ y: -10 }}
+                  className="d-flex flex-column align-items-center"
+                >
+                  <FaBootstrap />
+                  <p>Booststrap</p>
+                </motion.div>
               </div>
             </div>
           </motion.div>
@@ -65,9 +93,19 @@ export default function Skills() {
               <h4 className="mb-4">Backend</h4>
 
               <div className="d-flex flex-wrap justify-content-center gap-4 fs-1">
-                <FaNodeJs />
-
-                <SiDotnet />
+                <motion.div
+                  whileHover={{ y: -10 }}
+                  className="d-flex flex-column align-items-center"
+                >
+                  <FaNodeJs />
+                  <p>Node.js</p>
+                </motion.div>
+                <motion.div
+                  whileHover={{ y: -10 }}
+                  className="d-flex flex-column align-items-center"
+                >
+                  <SiDotnet />
+                </motion.div>
               </div>
             </div>
           </motion.div>
@@ -84,7 +122,21 @@ export default function Skills() {
               <h4 className="mb-4">Base de Datos</h4>
 
               <div className="d-flex flex-wrap justify-content-center gap-4 fs-1">
-                <SiMongodb />
+                <motion.div
+                  className="d-flex flex-column align-items-center"
+                  whileHover={{ y: -10 }}
+                >
+                  <SiMongodb />
+                  <p>MongoDB</p>
+                </motion.div>
+
+                <motion.div
+                  whileHover={{ y: -10 }}
+                  className="d-flex flex-column align-items-center"
+                >
+                  <DiMsqlServer />
+                  <p>SQL Server</p>
+                </motion.div>
               </div>
             </div>
           </motion.div>
@@ -101,11 +153,27 @@ export default function Skills() {
               <h4 className="mb-4">Herramientas</h4>
 
               <div className="d-flex flex-wrap justify-content-center gap-4 fs-1">
-                <FaGitAlt />
-
-                <FaGithub />
-
-                <SiPostman />
+                <motion.div
+                  whileHover={{ y: -10 }}
+                  className="d-flex flex-column align-items-center"
+                >
+                  <SiPostman />
+                  <p>Postman</p>
+                </motion.div>
+                <motion.div
+                  whileHover={{ y: -10 }}
+                  className="d-flex flex-column align-items-center"
+                >
+                  <FaGithub />
+                  <p>Github</p>
+                </motion.div>
+                <motion.div
+                  whileHover={{ y: -10 }}
+                  className="d-flex flex-column align-items-center"
+                >
+                  <FaGitAlt />
+                  <p>Git</p>
+                </motion.div>
               </div>
             </div>
           </motion.div>

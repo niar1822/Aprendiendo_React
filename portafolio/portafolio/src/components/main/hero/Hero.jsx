@@ -11,7 +11,7 @@ import { motion } from "framer-motion";
 import { TypeAnimation } from "react-type-animation";
 
 export default function Hero() {
-  const imgNasser = "./NasserDL.jpeg";
+  const imgNasser = "./img/NasserDL.jpeg";
   return (
     <section id="hero" className="hero">
       <div className="container d-flex justify-content-between">
@@ -61,11 +61,15 @@ export default function Hero() {
               </motion.div>
             </Stack>
           </div>
-          <motion.p className="mt-3" initial={{ x: -180 }} animate={{ x: 0 }}>
+          <motion.span
+            className="mt-3"
+            initial={{ x: -180 }}
+            animate={{ x: 0 }}
+          >
             Soy desarrollador Full Stack en formación con experiencia en React,
             JavaScript y Node.js. Disfruto crear aplicaciones modernas,
             escalables y enfocadas en la experiencia del usuario.
-          </motion.p>
+          </motion.span>
           <div className="mt-4">
             <motion.a
               className="me-3 btn btn-outline-primary"
@@ -123,7 +127,7 @@ export default function Hero() {
             </motion.a>
             <motion.a
               target="_blank"
-              href=""
+              href="mailto:nasserisraelcollado@gmail.com"
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
             >

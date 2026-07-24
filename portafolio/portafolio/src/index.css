@@ -3,16 +3,3 @@ body {
   background-color: #222;
   font-family: system-ui, sans-serif;
 }
-
-.hero {
-  min-height: 100vh;
-  padding: 100px 0;
-}
-
-.about {
-  padding: 100px 0;
-}
-
-.skills {
-  padding: 100px 0;
-}

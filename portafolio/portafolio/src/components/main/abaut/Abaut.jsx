@@ -1,10 +1,11 @@
 import Stack from "react-bootstrap/Stack";
 import Card from "react-bootstrap/Card";
 import { motion } from "framer-motion";
+import "./abaut.css";
 
 export default function Abaut() {
   return (
-    <motion.div
+    <motion.section
       className="container"
       id="abaut"
       initial={{ opacity: 0, y: 100 }}
@@ -13,7 +14,7 @@ export default function Abaut() {
     >
       <div className="row">
         <div className="col-lg-4">
-          <Card style={{ width: "18rem" }}>
+          <Card className="bg-dark" style={{ width: "18rem" }}>
             <Card.Body>
               <Card.Title> Full Stack Developer</Card.Title>
               <Card.Subtitle className="mb-2 text-muted">
@@ -63,6 +64,6 @@ export default function Abaut() {
           </div>
         </div>
       </div>
-    </motion.div>
+    </motion.section>
   );
 }
